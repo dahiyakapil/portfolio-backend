@@ -9,7 +9,7 @@ const app = express();
 
 app.use(helmet());
 app.use(cors({
-  origin: ["http://localhost:5173", "https://yourdomain.com"],
+  origin: ["http://localhost:5173", process.env.FRONTEND_URL],
 }));
 app.use(express.json({ limit: "10kb" }));
 
